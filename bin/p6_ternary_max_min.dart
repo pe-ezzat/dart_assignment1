@@ -3,11 +3,11 @@ import 'dart:io';
 // https://dart-tutorial.com/conditions-and-loops/ternary-operator-in-dart
 
 void main() {
-    double max;
-    double min;
-    double n1 = double.parse(stdin.readLineSync());
-    double n2 = double.parse(stdin.readLineSync());
-    double n3 = double.parse(stdin.readLineSync());
+    int max;
+    int min;
+    int n1 = int.parse(stdin.readLineSync());
+    int n2 = int.parse(stdin.readLineSync());
+    int n3 = int.parse(stdin.readLineSync());
 
     // Maximum:
     max = (n1 > n2) ? n1 : n2;
