@@ -1,0 +1,11 @@
+int x = 3;
+int y = 2;
+
+int z = x++;    
+z = 3
+x = 4
+
+int w = ++y;
+y = 3
+w = 3
+
