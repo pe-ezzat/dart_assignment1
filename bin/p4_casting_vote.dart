@@ -1,7 +1,7 @@
 import 'dart:io';
 
 void main() {
-    print('Number: ');
+    print('Age: ');
     int age = int.parse(stdin.readLineSync());
     if ( (age >= 21) && (age <= 120) ) {
         print('Congratulations! You are eligible for casting your vote');
